@@ -1,7 +1,7 @@
 {
   "_doc": "Kill-switch. paused=true → Maker IDLE. Checker only runs WATCHDOG recovery when by=deploy-watchdog; otherwise Checker IDLEs too.",
-  "paused": false,
-  "reason": null,
-  "since": null,
-  "by": null
+  "paused": true,
+  "reason": "Founder 2026-12-09: TangoAtelier paused in Orbita charter; automations removed. Resume by setting paused:false and recreating automations.",
+  "since": "2026-12-09T16:58:32Z",
+  "by": "claude-hub-session"
 }

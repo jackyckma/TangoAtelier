@@ -9,7 +9,7 @@
 
 **已完成：** M1–M4、M10；expectancy gate；Lab rebrand；progression character 多模板池。  
 
-**知識軌道（新）：** Founder 決策採 **最穩陣來源**（唔用 MuseScore.com／唔做第三方譜 ML）。政策見 `docs/research/KNOWLEDGE_SOURCE_POLICY.md`；計劃見 `PROJECT_PLAN.md` §3c；autopilot epic **E-03**（T-0007–T-0011 `ready`）。
+**知識軌道（新）：** Founder 決策採 **最穩陣來源**（唔用 MuseScore.com／唔做第三方譜 ML）。政策見 `docs/research/KNOWLEDGE_SOURCE_POLICY.md`；計劃見 `PROJECT_PLAN.md` §3c；autopilot epic **E-03**（T-0007–T-0011 `ready`）。**Autopilot 已暫停**（2026-12-09）：Orbita charter paused、Cursor Maker/Checker automations 已移除；狀態見 `docs/autopilot/pause-state.json`。
 
 **音樂性下一刀（人耳）：** expectancy 複驗 → **M6** → 克制 **M5**（可與 K-tasks 並行）。
 
